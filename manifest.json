@@ -1,0 +1,24 @@
+{
+  "name": "Álbum FIFA World Cup 2026",
+  "short_name": "FWC 2026",
+  "description": "Controla tu colección de cromos del Mundial 2026",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a1628",
+  "theme_color": "#c8a84b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
